@@ -1,0 +1,15 @@
+[project]
+name = "Meteocat"
+version = "0.1.0"
+description = "Un client de l'API de Meteocat per obtenir dades meteorològiques de Catalunya."
+authors = [{ name = "Víctor Vilà", email = "vvilaantonescu@gmail.com" }]
+license = "MIT"
+readme = "README.md"
+
+[project.urls]
+Homepage = "https://github.com/vvilaant/Meteocat"
+Issues = "https://github.com/vvilaant/Meteocat/issues"
+
+[build-system]
+requires = ["hatchling >= 1.26, pandas >= 3.0.1, requests >= 2.32.5"]
+build-backend = "hatchling.build"
